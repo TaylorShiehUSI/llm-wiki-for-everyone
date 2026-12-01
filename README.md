@@ -28,9 +28,10 @@ flowchart LR
 
 ### 路線 A：先不裝任何軟體，3 分鐘看懂「原來 AI 可以這樣搞！」（強烈推薦）
 不用下載、不用敲指令，直接在瀏覽器裡看一場貼近生活的**「租屋看房避雷」**示範：
-1. [**3 分鐘圖解體驗：租屋看房百科怎麼長大？**](docs/01-3min-tour.md) — 看 AI 如何把零散備忘錄收進比較表，甚至抓出「房東說台水台電 vs. 網友回報一度 5.5 元」的矛盾！
-2. [**3 個抽屜搞懂全部原理**](docs/02-three-drawers.md) — 不用背工程術語，3 分鐘看懂為什麼 AI 不會亂改你的檔案。
-3. 直接點開範例資料夾偷看長相：[百科總目錄](example-vault/wiki/index.md)｜[候選物件總比較表](example-vault/wiki/concepts/rental-comparison.md)｜[AI 編輯守則](example-vault/AGENTS.md)
+1. [**6 頁圖解簡報（PowerPoint，適合先快速瀏覽或拿去分享）**](docs/LLM_Wiki_小白入門_6頁簡報.pptx) — 6 張圖一次講完觀念翻轉、3 個抽屜、兩場租屋實戰與延伸應用。
+2. [**3 分鐘圖解體驗：租屋看房百科怎麼長大？**](docs/01-3min-tour.md) — 看 AI 如何把零散備忘錄收進比較表，甚至抓出「房東說台水台電 vs. 網友回報一度 5.5 元」的矛盾！
+3. [**3 個抽屜搞懂全部原理**](docs/02-three-drawers.md) — 不用背工程術語，3 分鐘看懂為什麼 AI 不會亂改你的檔案。
+4. 直接點開範例資料夾偷看長相：[百科總目錄](example-vault/wiki/index.md)｜[候選物件總比較表](example-vault/wiki/concepts/rental-comparison.md)｜[AI 編輯守則](example-vault/AGENTS.md)
 
 ### 路線 B：想在自己電腦親手玩一次！（約 10～15 分鐘）
 搭配免費的 Obsidian 與本機工作台 [llm-wiki-local-web](https://github.com/TaylorShiehUSI/llm-wiki-local-web)，用本專案附的「租屋看房範例」親手跑過兩場任務：
