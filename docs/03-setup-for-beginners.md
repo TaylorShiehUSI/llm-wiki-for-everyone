@@ -65,8 +65,6 @@ npm.cmd run build
 > **為什麼要切到固定版本（`f29b76c9...`）？**
 > 為了確保你看到的畫面、按鈕名稱跟本指南一模一樣，不會因為工作台改版而對不上。
 
-*(註：如果你還沒將本 repo 推上 GitHub、目前是直接在本機資料夾打開這份指南，請略過第 1 步 `git clone`，直接把你本機的 `example-vault` 複製成 `C:\llm-wiki-lab\my-rental-demo` 即可。)*
-
 ---
 
 ## 步驟 4：打開 Obsidian 與本機工作台，確認「三顆綠燈」
