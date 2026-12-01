@@ -1,0 +1,12 @@
+# 作業系統與編輯器暫存檔
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Obsidian 本機工作區狀態（若直接在範例資料夾開啟）
+example-vault/.obsidian/workspace.json
+example-vault/.obsidian/workspace-mobile.json
+
+# 使用者練習時自行建立的副本資料夾
+my-rental-demo/
+llm-wiki-demo/
